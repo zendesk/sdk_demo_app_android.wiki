@@ -7,6 +7,7 @@ The commit sha will usually be the latest state of master. You can go to the [ma
 In this example we will be releasing version 1.2.1. Please update the 1.2.1 below with the actual version that you are releasing.
 
 ```bash
+git fetch
 git tag -a "v1.2.1" <commit sha> -m "Release v1.2.1"
 git push origin --tags
 ```

@@ -1,6 +1,6 @@
 ## Releasing
 
-When you tag a build it will be released automatically. When you are happy with the codebase you can make make a tag and push it to GitHub. You will need to know the commit sha that you want to tag and the version number you want to tag it as. 
+When you tag a build it will be released automatically. When you are happy with the codebase you can make a tag and push it to GitHub. You will need to know the commit sha that you want to tag and the version number you want to tag it as. 
 
 The commit sha will usually be the latest state of master. You can go to the [master branch](https://github.com/zendesk/sdk_demo_app_android/tree/master) and copy the commit sha [as shown here](https://raw.githubusercontent.com/zendesk/sdk_demo_app_android/master/docs/images/commit_sha.png).
 
